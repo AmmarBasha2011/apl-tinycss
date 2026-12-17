@@ -1,0 +1,20 @@
+{
+  "name": "tinycss",
+  "package": "tinycss",
+  "version": "1.0.0",
+  "title": "مكتبة tinycss للغة APL",
+  "description": "مكتبة tinycss للغة APL. كلمات عربية للغة APL تلف حزمة tinycss.",
+  "entry": "tinycss_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "tinycss"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "tinycss"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-tinycss"
+}
