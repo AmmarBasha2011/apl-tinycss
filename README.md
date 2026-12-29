@@ -1,3 +1,5 @@
+Last updated: 2026-12-17
+
 # مكتبة tinycss للغة APL
 
 مكتبة tinycss للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `tinycss`.
